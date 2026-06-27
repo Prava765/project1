@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Techovault Solutions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <img id="logo"  src="logo.png" alt="photo">
+    <nav>
+      <a href="#Home">Home</a>
+      <a href="#Services">Services</a>
+      <a href="#contact">Contact</a>
+      <a href="#About">About</a>
+    </nav>
+  </header>
+  <header>
+    <h2>
+    <p style="background-image: url('background.jpeg'); background-size: cover; background-repeat: no-repeat; padding: 20px; color: rgb(14, 13, 13);" > Empowering Innovation with <br> TechoVault Solutions<br><br>
+
+    Australia’s premier IT and digital marketing <br>consulting firm, delivering cutting-edge <br> solutions to drive your business forward.</p>
+    </h2>
+    
+    </header>
+  <section id="Services">
+    <h3 style="background-image: url('contactphoto.png');">Services</h3>
+    <ol>
+      <li><img src="download.jpg">IT Consulting Services
+      <p>TechoVault Solutions offers comprehensive IT consulting services tailored to meet your business needs.</p></li>
+      <li><img src="digitalmarketing.jpeg">Digital Marketing Consulting
+      <p>Our digital marketing services help businesses enhance their online presence, attract their target audience, and convert leads into loyal customers</p></li>
+      <li><img src="end to end.jpeg">End-To-End Services
+      <p>TechoVault Software Solutions specializes in managing complex projects from inception to completion</p></li>
+    </ol>
+  </section>
+  
+  <section id="About">
+  <h4 style="background-image: url('contactphoto.png');"> About Us
+    <p >Techovault Solutions Pty Ltd is a premier IT and digital marketing consulting firm 
+        based in Australia.<br> Committed to delivering excellence, RAAV Software Solutions 
+        partners <br> with businesses across industries to provide cutting-edge solutions <br> that 
+        empower growth, efficiency, and innovation.<br> Our expertise spans a broad range of services, 
+        including <br>end-to-end IT consulting, project management, and digital marketing strategies<br> designed 
+        to help businesses achieve their goals.</p>
+  </h4>
+  </section>
+  
+
+  <section id="contact">
+    
+    <h5>Contact Us</h5>
+    <p>Interested in working together? <br> Fill out some info and we will be in touch shortly.<br> We can’t wait to hear from you!</p>
+    <form action="https://formsubmit.co/pravallika2813@gmail.com" method="POST">
+        <div class="Contact-Form">
+        <div class="form-group">
+            <label for="firstName">First Name <span style="color: red;">*</span></label>
+            <input type="text" id="firstName" name="firstName" required>
+        </div>
+
+        <div class="form-group">
+            <label for="lastName">Last Name <span style="color: red;">*</span></label>
+            <input type="text" id="lastName" name="lastName" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email <span style="color: red;">*</span></label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message <span style="color: red;">*</span></label>
+            <textarea id="message" name="message" required></textarea>
+        </div>
+
+
+        <button type="submit" class="submit-button">Send Message</button>
+    </form>
+</div>
+    <p2>Email me at: yourname@example.com</p2>
+  </section>
+
+  <script src="script.js"></script>
+  <footer>
+    <div class="social-icons">
+        <a href="https://facebook.com" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+        </a>
+        <a href="https://instagram.com/pravalika_reddie1" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram">
+        </a>
+        <a href="https://twitter.com" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter">
+        </a>
+      </div>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>About Us</h3>
+        <ul>
+          <nav>
+          <li><a href="#About">Our Story</a></li>
+          <li><a href="#Services">Mission</a></li>
+          <li><a href="#Contact">Careers</a></li>
+          </nav>
+          
+        </ul>
+      </div>
+  
+      <div class="footer-column">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#Services">IT consulting</a></li>
+          <li><a href="#Services">Digital Marketing</a></li>
+          <li><a href="#Services">ETE Encryption</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="#">Email Us</a></li>
+          <li><a href="#">Locations</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
+    </div>
+      <div class="footer-bottom">
+        &copy; 2025 My Company. All rights reserved.
+      </div>
+  </footer>
+</body>
+</html>
